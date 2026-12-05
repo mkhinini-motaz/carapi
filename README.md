@@ -60,8 +60,8 @@ php artisan serve
 php artisan test
 ```
 
-The code is archived and not maintained, and it may need an older PHP to run.
+The code is not maintained, and it may need an older PHP to run.
 
 ## Status
 
-Archived. I rebuilt First Car Rental with Claude Code as [car-rental](https://github.com/mkhinini-motaz/car-rental).
+Not maintained. I rebuilt First Car Rental with Claude Code as [car-rental](https://github.com/mkhinini-motaz/car-rental). Claude Code wrote this README; the commits before it, which hold the code, have no Claude co-author line.
